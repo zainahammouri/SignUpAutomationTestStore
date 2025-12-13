@@ -6,8 +6,9 @@
       <class name="Tests.SignUpTest">
         <methods>
           <include name="SetUp"/>
-          <include name="signUp"/>
           <include name="AfterFinishTheTest"/>
+          <include name="ThisIsSomthingThatRunBeforeEachTest"/>
+          <include name="FillTheData"/>
         </methods>
       </class> <!-- Tests.SignUpTest -->
     </classes>
